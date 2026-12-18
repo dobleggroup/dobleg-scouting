@@ -159,7 +159,6 @@ Cuando el usuario envíe datos GPS, **solo extraer datos de estos jugadores**. E
 | F. Watson | Franco Watson |
 | P. Guajardo | Paolo Guajardo |
 | F. Loyola | Favian Loyola |
-| J. Ginzo | Juan Martín Ginzo |
 | S. Cartagena | Santiago Cartagena |
 | R. Schlegel | Rodrigo Schlegel |
 
